@@ -6,7 +6,10 @@ import { plans } from "../constants/index.jsx";
 import Button from "../components/Button.jsx";
 
 const Pricing = () => {
-  const [monthly, setMonthly] = useState(false);
+  const [monthly, setMonthly] = useState(true);
+  const [currency, setCurrency] = useState("INR");
+
+  const getPrice = (amount) => (currency === "USD" ? Math.round(amount / 83) : amount);
 
   return (
     <section>
@@ -17,23 +20,42 @@ const Pricing = () => {
               Flexible pricing for teams of all sizes
             </h3>
 
-            <div className="relative z-4 mx-auto flex w-[375px] rounded-3xl border-[3px] border-s4/25 bg-s1/50 p-2 backdrop-blur-[6px] max-md:w-[310px]">
-              <button
-                className={clsx("pricing-head_btn", monthly && "text-p4")}
-                onClick={() => setMonthly(true)}
-              >
-                Monthly
-              </button>
-              <button
-                className={clsx("pricing-head_btn", !monthly && "text-p4")}
-                onClick={() => setMonthly(false)}
-              >
-                Annual
-              </button>
+            <div className="relative z-4 mx-auto flex w-[420px] flex-col gap-3 rounded-3xl border-[3px] border-s4/25 bg-s1/50 p-2 backdrop-blur-[6px] max-md:w-[310px]">
+              <div className="flex w-full">
+                <button
+                  className={clsx("pricing-head_btn", monthly && "text-p4")}
+                  onClick={() => setMonthly(true)}
+                >
+                  Monthly
+                </button>
+                <button
+                  className={clsx("pricing-head_btn", !monthly && "text-p4")}
+                  onClick={() => setMonthly(false)}
+                >
+                  Annual
+                </button>
+              </div>
+
+              <div className="flex justify-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setCurrency("INR")}
+                  className={clsx("rounded-full px-3 py-1 text-sm font-semibold", currency === "INR" ? "bg-primary text-white" : "bg-white text-slate-700")}
+                >
+                  INR
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setCurrency("USD")}
+                  className={clsx("rounded-full px-3 py-1 text-sm font-semibold", currency === "USD" ? "bg-primary text-white" : "bg-white text-slate-700")}
+                >
+                  USD
+                </button>
+              </div>
 
               <div
                 className={clsx(
-                  "g4 rounded-14 before:h-100 pricing-head_btn_before absolute left-2 top-2 h-[calc(100%-16px)] w-[calc(50%-8px)] overflow-hidden shadow-400 transition-transform duration-500",
+                  "g4 rounded-14 before:h-100 pricing-head_btn_before absolute left-2 top-2 h-[calc(50%-8px)] w-[calc(50%-8px)] overflow-hidden shadow-400 transition-transform duration-500",
                   !monthly && "translate-x-full",
                 )}
               />
@@ -106,10 +128,10 @@ const Pricing = () => {
                         index === 1 ? "text-p3" : "text-p4",
                       )}
                     >
-                      ${" "}
+                      {currency === "INR" ? "₹" : "$"}{" "}
                       <CountUp
-                        start={plan.priceMonthly}
-                        end={monthly ? plan.priceMonthly : plan.priceYearly}
+                        start={getPrice(plan.priceMonthly)}
+                        end={getPrice(monthly ? plan.priceMonthly : plan.priceYearly)}
                         duration={0.4}
                         useEasing={false}
                         preserveValue

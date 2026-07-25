@@ -11,85 +11,81 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4" alt="tailwindcss" />
   </div>
 
-<h3 align="center">Modern UI/UX SaaS Website</h3>
+<h3 align="center">ScaleStack Enterprise SaaS Landing Page</h3>
 
-   
 </div>
 
-## 📋 <a name="table">Table of Contents</a>
+## 📋 Table of Contents
 
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🕸️ [Snippets (Code to Copy)](#snippets)
-6. 🔗 [Assets](#links)
+1. [Introduction](#introduction)
+2. [Tech Stack](#tech-stack)
+3. [Features](#features)
+4. [Quick Start](#quick-start)
+5. [Project Structure](#project-structure)
+6. [Deployment Notes](#deployment-notes)
 
+## 🤖 Introduction
 
-## <a name="introduction">🤖 Introduction</a>
+ScaleStack is a modern AI-powered growth platform landing page built with React, Vite, and Tailwind CSS. The project presents a polished enterprise SaaS story for marketing, CRM, automation, analytics, and sales operations.
 
-Xora is a Modern UI/UX SaaS website developed using React.js and Tailwind CSS that exemplifies modern UI/UX principles.
-Its sleek design, seamless animations, and overall user experience set a high standard, serving as a reference or
-inspiration for future modern applications or websites in general.
+## ⚙️ Tech Stack
 
+- React 18
+- Vite 7
+- Tailwind CSS 3
+- React Scroll
+- React CountUp
+- clsx
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+## 🔋 Features
 
-- Vite
-- React.js
-- Tailwind CSS
+- Premium dark-mode capable landing page layout
+- Sticky navigation and responsive mobile experience
+- Hero, Features, Solutions, Pricing, Integrations, Testimonials, Blog, FAQ, Contact, and Footer sections
+- Centralized content data model for easy content updates
+- Production-friendly component architecture for extension and reuse
 
-## <a name="features">🔋 Features</a>
+## 🤸 Quick Start
 
-👉 **Stunning Sections**: Includes hero, features, pricing (monthly/yearly), FAQ, testimonials, and download software
-sections.
+Prerequisites:
 
-👉 **Smooth Animations**: Complex CSS for fluid animations and eye-catching effects.
+- Git
+- Node.js
+- npm
 
-👉 **Cool CSS Gradients**: Beautiful gradient effects using CSS `before` and `after` pseudo-elements.
-
-👉 **Seamless Navigation**: Offers a smooth user experience with intuitive navigation and scrolling.
-
-👉 **Optimized Performance**: Built for fast loading and an optimized experience.
-
-👉 **Pixel Perfect Design**: Ensures flawless responsiveness across all devices and screen sizes.
-
-and many more, including code architecture and reusability
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/julien-muke/saas-landing-page.git
-cd saas-landing-page
-```
-
-**Installation**
-
-Install the project dependencies using npm:
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-**Running the Project**
+Run the app locally:
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
+Build for production:
+
+```bash
+npm run build
+```
+
+## 🗂️ Project Structure
+
+```text
+src/
+  App.jsx
+  constants/index.jsx
+  sections/
+  components/
+public/
+  images/
+```
+
+## 🚀 Deployment Notes
+
+This project is configured as a standard Vite SPA. It can be deployed to any static hosting provider, CDN, or enterprise web platform after running the production build.
 
 ## <a name="snippets">🕸️ Snippets</a>
 

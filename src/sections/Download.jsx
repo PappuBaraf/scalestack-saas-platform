@@ -12,18 +12,14 @@ const Download = () => {
         <div className="container">
           <div className="flex items-center">
             <div className="relative mr-6 flex-540 max-xl:flex-280 max-lg:flex256 max-md:flex-100">
-              <div className="mb-10">
-                <img
-                  src="/images/xora.svg"
-                  width={160}
-                  height={55}
-                  alt="xora"
-                />
+              <div className="mb-10 inline-flex items-center gap-2 text-lg font-bold text-white">
+                <span className="inline-flex size-9 items-center justify-center rounded-full bg-primary text-white">S</span>
+                ScaleStack
               </div>
 
-              <p className="body-1 mb-10 max-w-md">
-                Try it now for free on iOS, Android, PC, Web - whatever your
-                flavor, we've got you covered.
+              <p className="body-1 mb-10 max-w-md text-slate-300">
+                Run your full growth engine from one AI-powered workspace across
+                marketing, CRM, sales, automation, and analytics.
               </p>
 
               <ul className="flex flex-wrap items-center gap-6">
@@ -34,6 +30,8 @@ const Download = () => {
                   >
                     <a
                       href={url}
+                      target="_blank"
+                      rel="noreferrer"
                       className="size-22 download_tech-icon_before relative flex items-center justify-center rounded-half border-2 border-s3 bg-s1 transition-borderColor duration-500"
                     >
                       <span className="absolute -top-2 rotate-90">
